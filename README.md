@@ -3,9 +3,8 @@
 一个面向秋招求职者的轻量投递管理工具，支持：
 
 - 按进度管理公司和岗位投递
-- 每日投递计划
 - 求职 Todo（简历、作品集、网申、面试准备等）
-- 待跟进和数据概览
+- 截止日期提醒：支持提前 1/3/7 天提醒，区分即将到期、今天到期和逾期
 - 浏览器本地存储，无需后端即可使用
 
 ## 本地运行
@@ -18,11 +17,12 @@ python3 -m http.server 4173
 
 ## GitHub Pages 部署
 
-项目已包含 GitHub Actions 工作流。将仓库推送到 GitHub 后：
+仓库已配置为从 `main` 分支根目录发布。首次设置或需要检查时：
 
 1. 打开仓库的 `Settings → Pages`。
-2. 将 `Build and deployment → Source` 设置为 `GitHub Actions`。
-3. 推送到 `main` 分支，工作流会自动发布网站。
+2. 将 `Build and deployment → Source` 设置为 `Deploy from a branch`。
+3. 选择 `main` 分支和 `/ (root)` 目录并保存。
+4. 之后更新 `main` 分支，网站会自动重新发布。
 
 发布地址通常是：
 
